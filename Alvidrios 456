@@ -1,0 +1,27 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+
+/**
+ *
+ * @author Aprendiz
+ */
+public class User_name {
+    
+    private int User_name;
+    private String user_name;
+    private String clave;
+
+    public int getUser_name() {
+        return User_name;
+    }
+
+    public String getUser_name() {
+        return user_name;
+    }
+
+    public String getClave() {
+        return clave;
+    }
+}
